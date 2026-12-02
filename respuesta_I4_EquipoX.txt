@@ -1,15 +1,15 @@
 Integrantes:
-- Apellido y nombre de ALFA:
-- Apellido y nombre de BETA:
-- Apellido y nombre de GAMMA:
+- Agustina Gonzalez Oviedo
+- Lara Frias
+- Juan Castro
 
-A- ¿Qué color de fondo tiene su página en TESTING?
+A- Tiene color de fondo azul (blue), modificado por BETA 
 
-B- ¿Qué color de fondo tiene su página en DESARROLLO?
+B- Tiene color de fondo amarillo (yellow), modificado por ALFA
 
-C- ¿Qué color de fondo tiene su página en MASTER?
+C- Tiene color de fondo azul (blue)
 
-D- ¿Qué favicon quedó en MASTER, el de ALFA o el de BETA?
+D- Quedo el favicon de BETA
 
 E- ¿Algún integrante tuvo problemas al hacer el push?
 
