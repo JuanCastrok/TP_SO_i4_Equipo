@@ -11,12 +11,27 @@ C- Tiene color de fondo azul (blue)
 
 D- Quedo el favicon de BETA
 
-E- ¿Algún integrante tuvo problemas al hacer el push?
+E- Si, BETA y GAMMA tuvieron problemas al intentar hacer el push.
 
-F- ¿Qué problemas surgieron?
+F- El mensaje de error obtenido fue el siguiente:
+$ git push origin TESTING
+To https://github.com/JuanCastrok/TP_SO_i4_Equipo.git
+ ! [rejected]        TESTING -> TESTING (fetch first)
+error: failed to push some refs to 'https://github.com/JuanCastrok/TP_SO_i4_Equipo.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 
-G- ¿Qué soluciones pueden aplicar y cuál sería la consecuencia de cada solución adoptada?
+Significa que la rama remota TESTING tiene cambios nuevos que aún no estaban descargados localmente, por lo que Git bloquea la subida hasta integrarlos.
 
-H- ¿Qué sucede si cada uno utiliza el push -f?
+G- Primero actualizamos nuestros repositorios al estado en el que ALFA lo dejo, luego entramos a index.html con nano, borramos  <<<<<<<, ======= >>>>>>>, lo cual nos impedia hacer el push, utilizamos el git add, git commit -m y finalmente nos deja hacer el push.
 
-I- ¿Qué debo hacer para que el index.html tenga todos los cambios de los puntos 18, 19 y 20 en DESARROLLO?
+H- No utilizamos el git push -f porque este podria borrar del repositorio los cambios.
+
+I- se deberían usar los siguientes comandos:
+git switch DESARROLLO
+git pull origin DESARROLLO
+git merge TESTING
+git push origin DESARROLLO
