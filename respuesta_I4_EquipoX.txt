@@ -1,0 +1,22 @@
+Integrantes:
+- Apellido y nombre de ALFA:
+- Apellido y nombre de BETA:
+- Apellido y nombre de GAMMA:
+
+A- ¿Qué color de fondo tiene su página en TESTING?
+
+B- ¿Qué color de fondo tiene su página en DESARROLLO?
+
+C- ¿Qué color de fondo tiene su página en MASTER?
+
+D- ¿Qué favicon quedó en MASTER, el de ALFA o el de BETA?
+
+E- ¿Algún integrante tuvo problemas al hacer el push?
+
+F- ¿Qué problemas surgieron?
+
+G- ¿Qué soluciones pueden aplicar y cuál sería la consecuencia de cada solución adoptada?
+
+H- ¿Qué sucede si cada uno utiliza el push -f?
+
+I- ¿Qué debo hacer para que el index.html tenga todos los cambios de los puntos 18, 19 y 20 en DESARROLLO?
